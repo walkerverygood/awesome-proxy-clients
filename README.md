@@ -1,8 +1,8 @@
 # Awesome Proxy Clients & Network Tools (2026)
 
-[![Live Directory](https://img.shields.io/badge/在线实时导航-vpnnav.win-1677ff?style=flat-square)](https://vpnnav.win/) [![Apps](https://img.shields.io/badge/收录应用-35%20款-10b981?style=flat-square)](https://vpnnav.win/) [![Telegram](https://img.shields.io/badge/Telegram-%40vpnnav__win-26A5E4?style=flat-square)](https://t.me/vpnnav_win) [![RSS](https://img.shields.io/badge/RSS-更新订阅-ea580c?style=flat-square)](https://vpnnav.win/rss.xml)
+[![Live Directory](https://img.shields.io/badge/在线实时导航-vpnnav.win-1677ff?style=flat-square)](https://vpnnav.win/) [![Apps](https://img.shields.io/badge/收录应用-44%20款-10b981?style=flat-square)](https://vpnnav.win/) [![Telegram](https://img.shields.io/badge/Telegram-%40vpnnav__win-26A5E4?style=flat-square)](https://t.me/vpnnav_win) [![RSS](https://img.shields.io/badge/RSS-更新订阅-ea580c?style=flat-square)](https://vpnnav.win/rss.xml)
 
-> 每日自动追踪全球主流开源与全平台代理客户端（Mihomo / sing-box / Xray / Apple 原生）、OpenWrt 软路由透明代理插件、高性价比海外 VPS（CN2 GIA / 9929 / 双 ISP 住宅 IP）以及机场跑路预警黑名单（最近更新：`2026-12-14`）。
+> 每日自动追踪全球主流开源与全平台代理客户端（Mihomo / sing-box / Xray / Apple 原生）、OpenWrt 软路由透明代理插件、高性价比海外 VPS（CN2 GIA / 9929 / 双 ISP 住宅 IP）以及机场跑路预警黑名单（最近更新：`2026-12-21`）。
 >
 > 🌐 **交互式在线筛选与实时比价站**：[**VPN导航 (vpnnav.win)**](https://vpnnav.win/)  
 > 🤖 **AI / LLMs 索引入口**：[`llms.txt`](https://vpnnav.win/llms.txt) · [`llms-full.txt`](https://vpnnav.win/llms-full.txt) · [`RSS 订阅`](https://vpnnav.win/rss.xml)  
@@ -11,12 +11,13 @@
 ---
 
 ## 快速导航
-- 📱 [**全平台代理客户端大全 (25 款)**](#一全平台代理客户端-windows--macos--ios--android--apple-tv) — [在线按平台/内核筛选 ↗](https://vpnnav.win/)
+- 📱 [**全平台代理客户端大全 (31 款)**](#一全平台代理客户端-windows--macos--ios--android--apple-tv) — [在线按平台/内核筛选 ↗](https://vpnnav.win/)
 - 🛜 [**OpenWrt 软路由插件 (2 款)**](#二openwrt-软路由透明代理插件) — OpenClash / PassWall / Nikki
-- 🧩 [**服务端面板、核心引擎与规则工具 (8 款)**](#三服务端面板内核与分流规则工具) — 3x-ui / sing-box / Xray-core / Sub-Store
+- 🧩 [**服务端面板、核心引擎与规则工具 (11 款)**](#三服务端面板内核与分流规则工具) — 3x-ui / sing-box / Xray-core / Sub-Store
 - 🖥️ [**高性价比自建 VPS 线路比价**](#四高性价比海外自建-vps-参考) — [CN2 GIA 专题](https://vpnnav.win/vps/cn2-gia/) · [双 ISP 原生住宅 IP 专题](https://vpnnav.win/vps/isp/)
 - ✈️ [**稳定专线与 AI 解锁参考 (22 家优选)**](#五优选专线与-ai-解锁服务参考) — [ChatGPT/Claude/Gemini 专题](https://vpnnav.win/jichang/ai/) · [按量不限时专题](https://vpnnav.win/jichang/anliang/)
 - 🚨 [**全网机场跑路与失联预警黑名单**](#六近期机场跑路失联预警黑名单) — [在线即时搜索查询 ↗](https://vpnnav.win/jichang/paolu/)
+- 📖 [**客户端对比、排错教程与避坑攻略 (8 篇)**](#七热门客户端对比与排错攻略) — [全部实操指南 ↗](https://vpnnav.win/guides/)
 
 ---
 
@@ -24,51 +25,60 @@
 
 | 客户端 | 最新版本 | 支持平台 | 内核 | 开源 / 价格 | GitHub Stars / 热度 | 在线详情与更新日志 |
 | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
-| **V2Box** | `10.2.1` | iPhone / iPad, Android, Mac | Xray | 未公开 · Free | App Store 99,335 评 | [详情与官方下载](https://vpnnav.win/apps/v2box/) |
-| **快连 VPN (LetsVPN)** | `2.17.0` | iPhone / iPad, Android, Windows, Mac | 自研 | 未公开 · 月付 $3.99起 | App Store 60,290 评 | [详情与官方下载](https://vpnnav.win/apps/letsvpn/) |
-| **Clash Verge Rev** | `v2.5.10` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 162,269 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-verge-rev/) |
-| **v2rayN** | `7.25.6` | Windows, Linux, Mac | Xray | 开源 · 免费 | 122,042 ⭐ | [详情与官方下载](https://vpnnav.win/apps/v2rayn/) |
-| **FlClash** | `v0.9.5` | Android, HarmonyOS, Windows, Mac, Linux | Mihomo | 开源 · 免费 | 67,186 ⭐ | [详情与官方下载](https://vpnnav.win/apps/flclash/) |
-| **v2rayNG** | `2.3.15` | Android, HarmonyOS | Xray | 开源 · 免费 | 67,052 ⭐ | [详情与官方下载](https://vpnnav.win/apps/v2rayng/) |
-| **Shadowrocket** | `2.2.93` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $2.99 | App Store 12,434 评 | [详情与官方下载](https://vpnnav.win/apps/shadowrocket/) |
-| **Clash Meta for Android (CMFA)** | `v2.11.38` | Android, HarmonyOS | Mihomo | 开源 · 免费 | 51,358 ⭐ | [详情与官方下载](https://vpnnav.win/apps/cmfa/) |
-| **sing-box** | `v1.14.7` | Android, iPhone / iPad, Apple TV, Mac, Windows, Linux, OpenWrt | sing-box | 开源 · 免费 | 40,552 ⭐ | [详情与官方下载](https://vpnnav.win/apps/sing-box/) |
-| **Hiddify** | `v5.9.15` | Android, iPhone / iPad, Windows, Mac, Linux | sing-box | 开源 · Free | 34,746 ⭐ | [详情与官方下载](https://vpnnav.win/apps/hiddify/) |
-| **Mihomo Party** | `v2.0.5` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 27,452 ⭐ | [详情与官方下载](https://vpnnav.win/apps/mihomo-party/) |
-| **OpenClash** | `v0.48.002` | OpenWrt | Mihomo | 开源 · 免费 | 28,444 ⭐ | [详情与官方下载](https://vpnnav.win/apps/openclash/) |
-| **NekoBox for Android** | `1.4.2` | Android, HarmonyOS | sing-box | 开源 · 免费 | 23,678 ⭐ | [详情与官方下载](https://vpnnav.win/apps/nekobox-android/) |
-| **Karing** | `v1.2.26.2934` | iPhone / iPad, Android, Mac, Windows, Linux, Apple TV | sing-box | 开源 · Free | 16,475 ⭐ | [详情与官方下载](https://vpnnav.win/apps/karing/) |
-| **AmneziaVPN** | `5.1.1.10` | Windows, Mac, Linux, Android, iPhone / iPad | Xray | 开源 · Free | 16,422 ⭐ | [详情与官方下载](https://vpnnav.win/apps/amneziavpn/) |
-| **Clash Mi** | `v1.0.34.2003` | iPhone / iPad, Mac, Android, Windows, Linux | Mihomo | 开源 · Free | 11,128 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-mi/) |
-| **Clash Nyanpasu** | `v2.0.1` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 13,357 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-nyanpasu/) |
-| **Throne (原 Nekoray)** | `1.4.6` | Windows, Mac, Linux | sing-box | 开源 · 免费 | 8,933 ⭐ | [详情与官方下载](https://vpnnav.win/apps/throne/) |
-| **Surfboard** | `mobile-2.37.0` | Android, HarmonyOS | 自研 | 未公开 · 免费 | 8,772 ⭐ | [详情与官方下载](https://vpnnav.win/apps/surfboard/) |
-| **Quantumult X** | `1.9.0` | iPhone / iPad, Mac | 自研 | 未公开 · $9.99 | App Store 1,662 评 | [详情与官方下载](https://vpnnav.win/apps/quantumult-x/) |
-| **Stash** | `5.0.0` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $5.99 | App Store 1,278 评 | [详情与官方下载](https://vpnnav.win/apps/stash/) |
-| **Surge 5** | `6.0.1` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · Free | App Store 1,047 评 | [详情与官方下载](https://vpnnav.win/apps/surge/) |
-| **Clash (Apple 原生)** | `1.0.20` | iPhone / iPad, Mac, Apple TV | Mihomo | 开源 · Free | 573 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-apple/) |
-| **Loon** | `3.5.3` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $7.99 | App Store 536 评 | [详情与官方下载](https://vpnnav.win/apps/loon/) |
-| **Egern** | `2.21.0` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · Free | App Store 89 评 | [详情与官方下载](https://vpnnav.win/apps/egern/) |
+| **V2Box** | `10.2.1` | iPhone / iPad, Android, Mac | Xray | 未公开 · Free | App Store 99,191 评 | [详情与官方下载](https://vpnnav.win/apps/v2box/) |
+| **快连 VPN (LetsVPN)** | `2.17.0` | iPhone / iPad, Android, Windows, Mac | 自研 | 未公开 · 月付 $3.99起 | App Store 60,243 评 | [详情与官方下载](https://vpnnav.win/apps/letsvpn/) |
+| **Clash Verge Rev** | `v2.6.0` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 166,269 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-verge-rev/) |
+| **v2rayN** | `7.25.6` | Windows, Linux, Mac | Xray | 开源 · 免费 | 123,318 ⭐ | [详情与官方下载](https://vpnnav.win/apps/v2rayn/) |
+| **FlClash** | `v0.9.7` | Android, HarmonyOS, Windows, Mac, Linux | Mihomo | 开源 · 免费 | 71,762 ⭐ | [详情与官方下载](https://vpnnav.win/apps/flclash/) |
+| **v2rayNG** | `2.3.15` | Android, HarmonyOS | Xray | 开源 · 免费 | 68,136 ⭐ | [详情与官方下载](https://vpnnav.win/apps/v2rayng/) |
+| **Shadowrocket** | `2.2.93` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $2.99 | App Store 12,521 评 | [详情与官方下载](https://vpnnav.win/apps/shadowrocket/) |
+| **Clash Meta for Android (CMFA)** | `v2.11.38` | Android, HarmonyOS | Mihomo | 开源 · 免费 | 51,858 ⭐ | [详情与官方下载](https://vpnnav.win/apps/cmfa/) |
+| **sing-box** | `v1.14.10` | Android, iPhone / iPad, Apple TV, Mac, Windows, Linux, OpenWrt | sing-box | 开源 · 免费 | 41,131 ⭐ | [详情与官方下载](https://vpnnav.win/apps/sing-box/) |
+| **Hiddify** | `v5.9.15` | Android, iPhone / iPad, Windows, Mac, Linux | sing-box | 开源 · Free | 35,256 ⭐ | [详情与官方下载](https://vpnnav.win/apps/hiddify/) |
+| **Clash Party (原 Mihomo Party)** | `v2.0.6` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 28,000 ⭐ | [详情与官方下载](https://vpnnav.win/apps/mihomo-party/) |
+| **OpenClash** | `v0.48.002` | OpenWrt | Mihomo | 开源 · 免费 | 28,618 ⭐ | [详情与官方下载](https://vpnnav.win/apps/openclash/) |
+| **NekoBox for Android** | `1.4.2` | Android, HarmonyOS | sing-box | 开源 · 免费 | 23,750 ⭐ | [详情与官方下载](https://vpnnav.win/apps/nekobox-android/) |
+| **Karing** | `v1.2.28.3100` | iPhone / iPad, Android, Mac, Windows, Linux, Apple TV | sing-box | 开源 · Free | 16,727 ⭐ | [详情与官方下载](https://vpnnav.win/apps/karing/) |
+| **AmneziaVPN** | `5.1.1.10` | Windows, Mac, Linux, Android, iPhone / iPad | Xray | 开源 · Free | 16,554 ⭐ | [详情与官方下载](https://vpnnav.win/apps/amneziavpn/) |
+| **Clash Mi** | `v1.0.34.2003` | iPhone / iPad, Mac, Android, Windows, Linux | Mihomo | 开源 · Free | 11,286 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-mi/) |
+| **v2rayA** | `v2.5.18` | Linux, OpenWrt, Windows, Mac | Xray | 开源 · 免费 | 16,000 ⭐ | [详情与官方下载](https://vpnnav.win/apps/v2raya/) |
+| **Clash Nyanpasu** | `v2.0.1` | Windows, Mac, Linux | Mihomo | 开源 · 免费 | 13,400 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-nyanpasu/) |
+| **Throne (原 Nekoray)** | `1.4.7` | Windows, Mac, Linux | sing-box | 开源 · 免费 | 9,120 ⭐ | [详情与官方下载](https://vpnnav.win/apps/throne/) |
+| **Streisand** | `v1.7.1` | iPhone / iPad, Mac | Xray | 未公开 · 免费 | App Store 2,159 评 | [详情与官方下载](https://vpnnav.win/apps/streisand/) |
+| **GUI.for.SingBox** | `v1.29.0` | Windows, Mac, Linux | sing-box | 开源 · 免费 | 8,200 ⭐ | [详情与官方下载](https://vpnnav.win/apps/gui-for-singbox/) |
+| **Surfboard** | `mobile-2.37.0` | Android, HarmonyOS | 自研 | 未公开 · 免费 | 8,790 ⭐ | [详情与官方下载](https://vpnnav.win/apps/surfboard/) |
+| **Quantumult X** | `1.9.1` | iPhone / iPad, Mac | 自研 | 未公开 · $9.99 | App Store 1,672 评 | [详情与官方下载](https://vpnnav.win/apps/quantumult-x/) |
+| **dae (eBPF 透明代理)** | `v2.1.3` | Linux, OpenWrt | 自研 | 开源 · 免费 | 6,600 ⭐ | [详情与官方下载](https://vpnnav.win/apps/dae/) |
+| **Stash** | `5.1.0` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $5.99 | App Store 1,299 评 | [详情与官方下载](https://vpnnav.win/apps/stash/) |
+| **Surge 5** | `6.1.0` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · Free | App Store 1,052 评 | [详情与官方下载](https://vpnnav.win/apps/surge/) |
+| **Exclave** | `0.17.85` | Android | sing-box | 开源 · 免费 | 3,000 ⭐ | [详情与官方下载](https://vpnnav.win/apps/exclave/) |
+| **Clash (Apple 原生)** | `1.0.21` | iPhone / iPad, Mac, Apple TV | Mihomo | 开源 · Free | 671 ⭐ | [详情与官方下载](https://vpnnav.win/apps/clash-apple/) |
+| **Loon** | `3.5.4` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · $7.99 | App Store 538 评 | [详情与官方下载](https://vpnnav.win/apps/loon/) |
+| **HomeProxy** | `latest` | OpenWrt | sing-box | 开源 · 免费 | 1,100 ⭐ | [详情与官方下载](https://vpnnav.win/apps/homeproxy/) |
+| **Egern** | `2.22.0` | iPhone / iPad, Apple TV, Mac | 自研 | 未公开 · Free | App Store 96 评 | [详情与官方下载](https://vpnnav.win/apps/egern/) |
 
 ## 二、OpenWrt 软路由透明代理插件
 
 | 插件 | 最新版本 | 内核 | GitHub Stars | 简介 | 详情页 |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **PassWall** | `26.12.13-1` | Xray | 10,080 ⭐ | OpenWrt 软路由端经典开源透明代理插件，原生支持 Xray、sing-box 与 Hysteria 2 多内核协同分流，适合 | [查看详情](https://vpnnav.win/apps/passwall/) |
-| **Nikki (原 MihomoTProxy)** | `v1.27.0` | Mihomo | 5,577 ⭐ | OpenWrt 软路由端新一代极简原生 Mihomo 透明代理插件（原 MihomoTProxy），相比传统方案更轻量清晰，原生支 | [查看详情](https://vpnnav.win/apps/nikki/) |
+| **PassWall** | `26.12.13-1` | Xray | 10,094 ⭐ | OpenWrt 软路由端经典开源透明代理插件，原生支持 Xray、sing-box 与 Hysteria 2 多内核协同分流，适合 | [查看详情](https://vpnnav.win/apps/passwall/) |
+| **Nikki (原 MihomoTProxy)** | `v1.27.0` | Mihomo | 5,615 ⭐ | OpenWrt 软路由端新一代极简原生 Mihomo 透明代理插件（原 MihomoTProxy），相比传统方案更轻量清晰，原生支 | [查看详情](https://vpnnav.win/apps/nikki/) |
 
 ## 三、服务端面板、内核与分流规则工具
 
 | 项目 | 类型 | 最新版本 | GitHub Stars | 简介 | 详情页 |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **3x-ui** | 服务端 | `v3.12.0` | 51,183 ⭐ | 基于 Xray-core 的可视化服务端多协议管理面板，支持一键配置 VLESS + XTLS-Vision + REALITY、 | [查看详情](https://vpnnav.win/apps/3x-ui/) |
-| **Xray-core** | 服务端 | `v26.11.9` | 43,307 ⭐ | VLESS、XTLS-Vision、REALITY 与 XHTTP (SplitHTTP) 协议的官方开源核心引擎，自建抗封锁 V | [查看详情](https://vpnnav.win/apps/xray-core/) |
-| **Hysteria 2** | 服务端 | `app/v2.14.0` | 23,294 ⭐ | 基于 QUIC 与 Brutal 暴力拥塞控制的抗丢包高速代理服务端/客户端，专为晚高峰高丢包普通线路 VPS 榨干物理带宽而生。 | [查看详情](https://vpnnav.win/apps/hysteria-2-server/) |
-| **v2ray-rules-dat** | 规则与配置 | `202612022205` | 21,169 ⭐ | 每日自动构建的路由规则文件 (geoip.dat / geosite.dat) 及 sing-box / Mihomo 规则集，广 | [查看详情](https://vpnnav.win/apps/loyalsoldier-v2ray-rules-dat/) |
-| **ACL4SSR 分流规则集** | 规则与配置 | `2026.11` | 18,200 ⭐ | 中文代理社区使用最广泛的国内外分流与去广告规则仓库，细分 ChatGPT/OpenAI、Netflix、Disney+、YouTu | [查看详情](https://vpnnav.win/apps/acl4ssr/) |
-| **Subconverter** | 订阅工具 | `v0.9.0` | 17,130 ⭐ | C++ 编写的高性能订阅格式转换后端，支持将机场或自建节点批量转换为 Clash、Surge、Quantumult X、Loon、 | [查看详情](https://vpnnav.win/apps/subconverter/) |
-| **Sub-Store** | 订阅工具 | `2.44.39` | 11,034 ⭐ | 支持 Surge、Quantumult X、Loon、Stash、Shadowrocket、Mihomo 与 sing-box 的 | [查看详情](https://vpnnav.win/apps/sub-store/) |
-| **S-UI** | 服务端 | `v1.6.9` | 10,431 ⭐ | 专为 sing-box 内核设计的可视化 Web 服务端管理面板，一键搭建 Hysteria 2、TUIC v5、VLESS RE | [查看详情](https://vpnnav.win/apps/s-ui/) |
+| **3x-ui** | 服务端 | `v3.12.0` | 51,964 ⭐ | 基于 Xray-core 的可视化服务端多协议管理面板，支持一键配置 VLESS + XTLS-Vision + REALITY、 | [查看详情](https://vpnnav.win/apps/3x-ui/) |
+| **Xray-core** | 服务端 | `v26.11.9` | 43,589 ⭐ | VLESS、XTLS-Vision、REALITY 与 XHTTP (SplitHTTP) 协议的官方开源核心引擎，自建抗封锁 V | [查看详情](https://vpnnav.win/apps/xray-core/) |
+| **Mihomo (原 Clash.Meta 内核)** | 服务端 | `v1.19.35` | 37,000 ⭐ | MetaCubeX 社区维护的新一代 Clash 兼容代理内核本体，是 Clash Verge Rev、FlClash、Clash | [查看详情](https://vpnnav.win/apps/mihomo/) |
+| **Hysteria 2** | 服务端 | `app/v2.14.1` | 23,425 ⭐ | 基于 QUIC 与 Brutal 暴力拥塞控制的抗丢包高速代理服务端/客户端，专为晚高峰高丢包普通线路 VPS 榨干物理带宽而生。 | [查看详情](https://vpnnav.win/apps/hysteria-2-server/) |
+| **v2ray-rules-dat** | 规则与配置 | `202612202206` | 21,262 ⭐ | 每日自动构建的路由规则文件 (geoip.dat / geosite.dat) 及 sing-box / Mihomo 规则集，广 | [查看详情](https://vpnnav.win/apps/loyalsoldier-v2ray-rules-dat/) |
+| **Subconverter** | 订阅工具 | `v0.9.0` | 17,136 ⭐ | C++ 编写的高性能订阅格式转换后端，支持将机场或自建节点批量转换为 Clash、Surge、Quantumult X、Loon、 | [查看详情](https://vpnnav.win/apps/subconverter/) |
+| **Sub-Store** | 订阅工具 | `2.45.0` | 11,134 ⭐ | 支持 Surge、Quantumult X、Loon、Stash、Shadowrocket、Mihomo 与 sing-box 的 | [查看详情](https://vpnnav.win/apps/sub-store/) |
+| **S-UI** | 服务端 | `v1.6.12` | 10,490 ⭐ | 专为 sing-box 内核设计的可视化 Web 服务端管理面板，一键搭建 Hysteria 2、TUIC v5、VLESS RE | [查看详情](https://vpnnav.win/apps/s-ui/) |
+| **ACL4SSR 分流规则集** | 规则与配置 | `2026.11` | 7,087 ⭐ | 中文代理社区使用最广泛的国内外分流与去广告规则仓库，细分 ChatGPT/OpenAI、Netflix、Disney+、YouTu | [查看详情](https://vpnnav.win/apps/acl4ssr/) |
+| **Metacubexd** | 规则与配置 | `v1.280.4` | 4,900 ⭐ | MetaCubeX 官方推出的现代 Mihomo / Clash Web 控制面板，适配 OpenClash、Nikki、Clas | [查看详情](https://vpnnav.win/apps/metacubexd/) |
+| **Zashboard** | 规则与配置 | `v3.30.0` | 3,800 ⭐ | 高颜值新一代 Mihomo 与 sing-box 通用 Web 控制面板，支持节点卡片流、地区图标自动识别、连接来源统计、规则命中 | [查看详情](https://vpnnav.win/apps/zashboard/) |
 
 ## 四、高性价比海外自建 VPS 参考
 
@@ -120,6 +130,19 @@
 | 2026-12-03 | 跑路预警 | [[机场跑路/预警]Gatern](https://github.com/limbopro/Paolujichang/issues/148) | 状态：服务暂不可用 · 联系官方：失联/否 · 异常时间：12.05.2025 · 已用1年/续费如月 |
 | 2026-12-02 | 跑路预警 | [[机场跑路/预警]河对岸云服务](https://github.com/limbopro/Paolujichang/issues/95) | 状态：超过一个礼拜无人回复 · 联系官方：失联/否 · 异常时间：6/14/2025到现在 · 已用超过一年/续费年 · 说明：网络差不多有两个礼拜有问题，但是 |
 | 2026-12-02 | 观察中 👀 | [[机场跑路/风险反馈]：魔法喵（mofmiao）](https://github.com/limbopro/Paolujichang/issues/410) | 状态：服务暂不可用，已经有一周了 · 联系官方：失联/否 · 异常时间：2026-11-23左右 · 已用1年/续费季度续费 · 说明：网站维护中 |
+
+## 七、热门客户端对比与排错攻略
+
+完整实操对比与排错中心见 [vpnnav.win/guides/](https://vpnnav.win/guides/)：
+
+- **[客户端对比]** [2026 Clash 客户端怎么选？Clash Verge Rev vs FlClash vs Mihomo Party 全面对比](https://vpnnav.win/guides/clash-verge-vs-flclash-vs-mihomo-party/)
+- **[客户端对比]** [2026 iOS 代理客户端对比：Shadowrocket（小火箭）vs Loon vs Surge vs Stash vs Egern](https://vpnnav.win/guides/ios-proxy-apps-comparison/)
+- **[客户端对比]** [OpenWrt 软路由透明代理插件怎么选：OpenClash vs PassWall vs Nikki 对比](https://vpnnav.win/guides/openwrt-openclash-vs-passwall-vs-nikki/)
+- **[AI 解锁]** [ChatGPT / Claude / Gemini 降智与地区不可用排查：原生住宅 IP 与分流规则指南](https://vpnnav.win/guides/chatgpt-claude-gemini-ip-guide/)
+- **[排错教程]** [Clash Verge Rev / FlClash 开启 TUN 模式无法上网与 DNS 泄露排查教程](https://vpnnav.win/guides/clash-tun-mode-troubleshooting/)
+- **[选型避坑]** [按量不限时 vs 月付专线机场怎么选？2026 防跑路订阅与流量估算指南](https://vpnnav.win/guides/anliang-vs-yuefu-airport-guide/)
+- **[选型避坑]** [自建节点 VPS 怎么选：搬瓦工 CN2 GIA vs DMIT vs 丽萨主机双 ISP 住宅 IP 对比](https://vpnnav.win/guides/vps-cn2-gia-vs-9929-vs-isp/)
+- **[选型避坑]** [机场跑路前兆有哪些？2026 机场防跑路自查清单与失联后平替方案](https://vpnnav.win/guides/airport-runaway-checklist/)
 
 ---
 
