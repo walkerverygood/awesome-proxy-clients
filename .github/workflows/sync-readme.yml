@@ -1,0 +1,35 @@
+name: Auto Sync README from vpnnav.win
+
+on:
+  schedule:
+    # 每天北京时间 08:30（主站 08:00 同步完成后 30 分钟）自动拉取最新 README
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest README from vpnnav.win
+        run: |
+          curl -fsSL "https://vpnnav.win/awesome-readme.md" -o README.new.md
+          grep -q "^# Awesome Proxy Clients" README.new.md
+          mv README.new.md README.md
+
+      - name: Commit and push if updated
+        run: |
+          git config user.name "vpnnav-bot"
+          git config user.email "bot@vpnnav.win"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(auto-sync): refresh proxy clients, VPS & warnings from vpnnav.win"
+            git push origin main
+          else
+            echo "README is already up to date."
+          fi
