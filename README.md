@@ -2,7 +2,7 @@
 
 [![Live Directory](https://img.shields.io/badge/在线实时导航-vpnnav.win-1677ff?style=flat-square)](https://vpnnav.win/) [![Apps](https://img.shields.io/badge/收录应用-44%20款-10b981?style=flat-square)](https://vpnnav.win/) [![Telegram](https://img.shields.io/badge/Telegram-%40vpnnav__win-26A5E4?style=flat-square)](https://t.me/vpnnav_win) [![RSS](https://img.shields.io/badge/RSS-更新订阅-ea580c?style=flat-square)](https://vpnnav.win/rss.xml)
 
-> 每日自动追踪全球主流开源与全平台代理客户端（Mihomo / sing-box / Xray / Apple 原生）、OpenWrt 软路由透明代理插件、高性价比海外 VPS（CN2 GIA / 9929 / 双 ISP 住宅 IP）以及机场跑路预警黑名单（最近更新：`2026-12-23`）。
+> 每日自动追踪全球主流开源与全平台代理客户端（Mihomo / sing-box / Xray / Apple 原生）、OpenWrt 软路由透明代理插件、高性价比海外 VPS（CN2 GIA / 9929 / 双 ISP 住宅 IP）以及机场跑路预警黑名单（最近更新：`2026-12-24`）。
 >
 > 🌐 **交互式在线筛选与实时比价站**：[**VPN导航 (vpnnav.win)**](https://vpnnav.win/)  
 > 🤖 **AI / LLMs 索引入口**：[`llms.txt`](https://vpnnav.win/llms.txt) · [`llms-full.txt`](https://vpnnav.win/llms-full.txt) · [`RSS 订阅`](https://vpnnav.win/rss.xml)  
